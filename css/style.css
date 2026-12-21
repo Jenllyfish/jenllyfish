@@ -123,10 +123,20 @@ p{
       margin-left: 8rem;
 }
 
+.row {
+  display: flex;
+}
+
+.column {
+  justify-content: center;
+  width:50%;
+  margin-left: 22%;
+}
+
 .flex-container {
   display: flex;
-      margin: auto;
-    text-align: center;
+  margin: auto;
+  text-align: center;
 }
 
 .flex-container-grid {
