@@ -154,10 +154,8 @@ p{
   margin: auto;
 }
 
- .draw {
-  display: flex;
-  padding: 50; 
-  margin: 50;
+ .waitroom {
+  width:30%;
   }
 
 
