@@ -127,11 +127,6 @@ p{
   display: flex;
 }
 
-.column {
-  justify-content: center;
-  width:50%;
-  margin-left: 22%;
-}
 
 .flex-container {
   display: flex;
@@ -150,7 +145,7 @@ p{
 }
 
 .img-flyers {
-  width:25%;
+  width:22%;
   margin: auto;
 }
 
