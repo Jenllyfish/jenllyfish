@@ -127,6 +127,11 @@ p{
   display: flex;
 }
 
+.column {
+  justify-content: center;
+  width:50%;
+  margin-left: 22%;
+}
 
 .flex-container {
   display: flex;
@@ -145,10 +150,19 @@ p{
 }
 
 .img-flyers {
-  width:22%;
-  margin: auto;
+width: 20%;
+aspect-ratio: 4/5;
 }
 
+.img-waitroom {
+width: 20%;
+aspect-ratio: 16/9;
+}
+
+.img-card {
+width: 25%;
+aspect-ratio: 3/2;
+}
 
 footer {
   text-align: center;
