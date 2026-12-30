@@ -38,7 +38,7 @@ a.bigtext {
     justify-content: center;
     color:#27333f;
     font-family: Condiment, cursive;
-    padding-right: 10rem;
+    padding-right: 9.75rem;
 }
 
 .site-header{
@@ -120,7 +120,7 @@ p{
     display: inline-block;
     margin-right: auto;
     margin-bottom: auto;
-    padding-right: 1.5rem;
+    padding-right: 1.25rem;
 }
 
 .navbar{
@@ -128,8 +128,8 @@ p{
   justify-content: center;
   font-family: "Helvetica";
   font-size: 1rem;
-  padding-right: 12rem;
-      margin-left: 8rem;
+  padding-right: 13rem;
+  margin-left: 8rem;
 }
 
 .row {
@@ -212,9 +212,15 @@ aspect-ratio: 3/2;
       text-align: center;
     font-family: "Helvetica";
     color:#27333f;   
-    font-size: 1.75rem;
+    font-size: 1.45rem;
     line-height: 2rem;
     letter-spacing: .25rem;}
+
+.ul {
+  justify-content: center;
+  padding-right:1rem;
+}
+
 
 .navbar ul li{
     list-style: none;
@@ -234,3 +240,4 @@ aspect-ratio: 3/2;
 }
 
 }
+
