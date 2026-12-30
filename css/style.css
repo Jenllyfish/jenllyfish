@@ -38,6 +38,7 @@ a.bigtext {
     justify-content: center;
     color:#27333f;
     font-family: Condiment, cursive;
+    padding-right: 10rem;
 }
 
 .site-header{
@@ -45,6 +46,8 @@ a.bigtext {
   justify-content: center;
   background-color: #fffad4;
   padding-bottom: 1rem;
+  top:0;
+  left:0;
 }
 
 .subhead{
@@ -58,7 +61,8 @@ h1 {
     color:#27333f;   
     text-align: center;
     font-size: 5rem;
-    margin-bottom: -2.75rem;
+        margin-bottom: -2.75rem;
+    margin-left: 5rem;
     line-height: 7.5rem;
     letter-spacing: .5rem;}
 h2 { 
@@ -66,9 +70,7 @@ h2 {
     color:#27333f; 
   font-weight: 600;
   text-align: center;
-    font-size: 250%; 
-    line-height: 50%;
-    letter-spacing: 10%; }
+    font-size: 250%; line-height: 50%; letter-spacing: 10%; }
 h3 { 
   font-family: "Helvetica"; 
   color: #56666B;
@@ -126,6 +128,8 @@ p{
   justify-content: center;
   font-family: "Helvetica";
   font-size: 1rem;
+  padding-right: 12rem;
+      margin-left: 8rem;
 }
 
 .row {
@@ -179,8 +183,8 @@ aspect-ratio: 3/2;
 }
 
 @media screen and (min-width: 200px) and (max-width: 768px){
- 
-.site-header{
+
+  .site-header{
   position: sticky;
   justify-content: center;
   background-color: #fffad4;
@@ -192,7 +196,7 @@ aspect-ratio: 3/2;
     justify-content: center;
     color:#27333f;
     font-family: Condiment, cursive;
-    padding-left: 5rem;
+    margin-left: 1rem;
     
 } 
 
@@ -204,11 +208,11 @@ aspect-ratio: 3/2;
  
  
   h1 { 
-      display: flex;  
+    display: flex;  
+      text-align: center;
     font-family: "Helvetica";
     color:#27333f;   
-    text-align: center;
-    font-size: 1rem;
+    font-size: 1.75rem;
     line-height: 2rem;
     letter-spacing: .25rem;}
 
