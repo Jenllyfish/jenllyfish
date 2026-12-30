@@ -1,3 +1,4 @@
+
 body {
     background: #fffad4;
     margin: auto;
@@ -59,18 +60,17 @@ h1 {
     color:#27333f;   
     display: flex;
     text-align: center;
-    margin-bottom: -2.75rem;
+    font-size: 5rem;
+        margin-bottom: -2.75rem;
     margin-left: 5rem;
-    font-size: 5rem; line-height: 7.5rem;  letter-spacing: .5rem;}
+    line-height: 7.5rem;
+    letter-spacing: .5rem;}
 h2 { 
     font-family: "Condiment", cursive; 
     color:#27333f; 
-    margin-top: 2rem;
-    margin-bottom: -1rem;
-    margin-left: 1.5rem;
   font-weight: 600;
   text-align: center;
-    font-size: 3.5rem; line-height: .7; letter-spacing: .3rem; }
+    font-size: 250%; line-height: 50%; letter-spacing: 10%; }
 h3 { 
   font-family: "Helvetica"; 
   color: #56666B;
