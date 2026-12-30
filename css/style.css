@@ -107,7 +107,7 @@ h6 {
 p{
     font-family: "Helvetica"; 
     color: #56666B;
-    margin-top: 1rem;
+    margin-top: -2rem;
     margin-bottom: 1rem;
     padding: 20px 30px 20px;
     width: 100%;
@@ -142,7 +142,8 @@ p{
 }
 
 .img-me{
-  margin-left: 2.5rem;
+justify-content: center;
+padding-right: 3.5rem;
 }
 
 .flex-container {
@@ -243,6 +244,31 @@ h5 {
   font-size: 1rem; 
   line-height: 1;  
   letter-spacing: -.1rem; }
+
+
+.row {
+  display: flex;
+}
+
+.column {
+  justify-content: center;
+  width:20%;
+  margin-right: 22%;
+}
+
+.img-me{
+  justify-content: center;
+}
+
+p{
+    font-family: "Helvetica"; 
+    color: #56666B;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 20px 30px 20px;
+    width: 100%;
+    font-size: 1rem; line-height: 1.6;  letter-spacing: 0;
+}
 
 
 }
