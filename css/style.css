@@ -131,10 +131,6 @@ p{
   margin-left: 8rem;
 }
 
-.row {
-  display: flex;
-}
-
 .column {
   justify-content: center;
   width:50%;
@@ -246,10 +242,6 @@ h5 {
   letter-spacing: -.1rem; }
 
 
-.row {
-  display: flex;
-}
-
 .column {
   justify-content: center;
   width:20%;
@@ -263,11 +255,6 @@ h5 {
 p{
     font-family: "Helvetica"; 
     color: #56666B;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-    padding: 20px 30px 20px;
-    width: 100%;
-    font-size: 1rem; line-height: 1.6;  letter-spacing: 0;
 }
 
 
