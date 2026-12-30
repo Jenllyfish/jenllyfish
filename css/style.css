@@ -181,3 +181,58 @@ aspect-ratio: 3/2;
   width:13.3%;
   aspect-ratio: 4/5;
 }
+
+@media screen and (min-width: 200px) and (max-width: 768px){
+ 
+.site-header{
+  position: sticky;
+  justify-content: center;
+  background-color: #fffad4;
+  top:0;
+  left:0;
+}
+ 
+.title{
+    display: flex;
+    justify-content: center;
+    color:#27333f;
+    font-family: Condiment, cursive;
+} 
+
+
+  a.bigtext {
+  text-decoration: none;
+  color:#27333f;
+}
+ 
+ 
+  h1 { 
+    font-family: "Helvetica";
+    color:#27333f;   
+    display: flex;
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: .25rem;}
+
+.navbar ul li{
+    list-style: none;
+    justify-content: center;
+    display: inline-block;
+    margin-bottom: auto;
+}
+
+.navbar{
+  display: flex;
+  justify-content: center;
+  font-family: "Helvetica";
+  font-size: .5rem;
+  padding-right: 1rem;
+      margin-left: 1rem;
+}
+
+
+
+
+
+
+}
