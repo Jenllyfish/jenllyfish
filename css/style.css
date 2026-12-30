@@ -38,7 +38,6 @@ a.bigtext {
     justify-content: center;
     color:#27333f;
     font-family: Condiment, cursive;
-    padding-right: 10rem;
 }
 
 .site-header{
@@ -46,8 +45,6 @@ a.bigtext {
   justify-content: center;
   background-color: #fffad4;
   padding-bottom: 1rem;
-  top:0;
-  left:0;
 }
 
 .subhead{
@@ -56,13 +53,12 @@ a.bigtext {
 }
 
 h1 { 
+    display: flex;    
     font-family: "Helvetica";
     color:#27333f;   
-    display: flex;
     text-align: center;
     font-size: 5rem;
-        margin-bottom: -2.75rem;
-    margin-left: 5rem;
+    margin-bottom: -2.75rem;
     line-height: 7.5rem;
     letter-spacing: .5rem;}
 h2 { 
@@ -70,7 +66,9 @@ h2 {
     color:#27333f; 
   font-weight: 600;
   text-align: center;
-    font-size: 250%; line-height: 50%; letter-spacing: 10%; }
+    font-size: 250%; 
+    line-height: 50%;
+    letter-spacing: 10%; }
 h3 { 
   font-family: "Helvetica"; 
   color: #56666B;
@@ -128,8 +126,6 @@ p{
   justify-content: center;
   font-family: "Helvetica";
   font-size: 1rem;
-  padding-right: 12rem;
-      margin-left: 8rem;
 }
 
 .row {
@@ -188,8 +184,7 @@ aspect-ratio: 3/2;
   position: sticky;
   justify-content: center;
   background-color: #fffad4;
-  top:0;
-  left:0;
+  margin-top: 3rem;
 }
  
 .title{
@@ -197,6 +192,8 @@ aspect-ratio: 3/2;
     justify-content: center;
     color:#27333f;
     font-family: Condiment, cursive;
+    padding-left: 5rem;
+    
 } 
 
 
@@ -207,17 +204,19 @@ aspect-ratio: 3/2;
  
  
   h1 { 
+      display: flex;  
     font-family: "Helvetica";
     color:#27333f;   
-    display: flex;
     text-align: center;
     font-size: 1rem;
+    line-height: 2rem;
     letter-spacing: .25rem;}
 
 .navbar ul li{
     list-style: none;
     justify-content: center;
     display: inline-block;
+    margin-top: 2rem;
     margin-bottom: auto;
 }
 
@@ -227,12 +226,7 @@ aspect-ratio: 3/2;
   font-family: "Helvetica";
   font-size: .5rem;
   padding-right: 1rem;
-      margin-left: 1rem;
+  margin-left: 1rem;
 }
-
-
-
-
-
 
 }
